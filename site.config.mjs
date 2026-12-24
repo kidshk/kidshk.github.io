@@ -149,24 +149,26 @@ export const adsEnabled = () => /^ca-pub-\d{10,20}$/.test(ADSENSE.publisherId.tr
 //  改 THEME 一個字就換晒全站顏色。所有顏色會變成 CSS 變數（--c-primary、--c-accent…），
 //  衍生色（淺色底、文字用嘅深色 accent、accent 按鈕上嘅字色）由 src/lib/theme.mjs
 //  按 WCAG AA（4.5:1）自動計算，唔使手動調。
-//  KidsHK 主題：柔和暖天藍 + 暖杏桃，與同系列其他站嘅配色明確區分。
-//    primary #1F5F8B = 頁頭頂線、hero、H1/H2、表格標題列、logo（配白字）
-//    accent  #D97757 = 暖杏桃，只作細小非文字裝飾（圖示、底線、進度、分隔）
-//    cta     #B4532A = 全站唯一實色白字按鈕（深杏桃），hover #96401E、active #7C3317
+//  KidsHK 主題：親子繪本館配色 — 奶霜紙底 + 柔霧紫 + 陶土珊瑚，溫暖而唔冷硬。
+//    primary #6B3FA0 = 柔霧紫，白字對比 7.38:1（AA/AAA）；頁頭頂線、H1/H2、連結、表格標題列
+//    accent  #D97757 = 陶土珊瑚，只作裝飾／圖示／底線／進度（白底 3.12:1，唔好直接放白字或細字）
+//    accentInk #B4532A = 細字用深陶土（白底 4.99:1、奶霜底 4.84:1）
+//    bg      #FFFBF7 = 奶霜白紙感底；text #2E233A = 深紫灰墨色（對比 14.4:1）
+//    cta     #6B3FA0 = 全站唯一實色白字按鈕（柔霧紫），hover #593284、active #48286A
 // =============================================================
 export const THEMES = {
-  'kidshk-sky-apricot': {
-    label: '暖天藍・暖杏桃',
-    primary: '#1F5F8B', accent: '#D97757', bg: '#FFFFFF', alt: '#F3F7FA',
-    text: '#1B2733', muted: '#55616E',
-    accentInk: '#B4532A', success: '#2E9E7B', successInk: '#1F5F8B',
-    cta: '#B4532A', ctaHover: '#96401E', ctaActive: '#7C3317',
-    dealBg: '#EEF5FA', dealFg: '#1F5F8B', dealBorder: '#C5DDEB',
-    tagBg: '#FCEDE6', tagFg: '#8A3C24',
+  'kidshk-storybook': {
+    label: '親子繪本館・柔霧紫',
+    primary: '#6B3FA0', accent: '#D97757', bg: '#FFFBF7', alt: '#F7F1FA',
+    text: '#2E233A', muted: '#63566F',
+    accentInk: '#B4532A', success: '#2E9E7B', successInk: '#6B3FA0',
+    cta: '#6B3FA0', ctaHover: '#593284', ctaActive: '#48286A',
+    dealBg: '#F3EDFA', dealFg: '#5A3487', dealBorder: '#D9C8EC',
+    tagBg: '#FBEAE2', tagFg: '#8A3C24',
   },
 };
 // 現用主題。build 時可用環境變數 KIDSHK_THEME 臨時覆蓋（只供預覽）。
-export const THEME = 'kidshk-sky-apricot';
+export const THEME = 'kidshk-storybook';
 
 // =============================================================
 //  電郵訂閱（Newsletter）

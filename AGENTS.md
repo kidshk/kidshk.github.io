@@ -67,7 +67,8 @@ scripts/check-content.mjs  文章質素檢查
 - 唔好自己作一個 publisher ID。
 
 ## 配色主題（THEME）
-- 現用 `THEME = 'kidshk-sky-apricot'`：柔和暖天藍 `#1F5F8B` + 暖杏桃 `#D97757`，CTA 用深杏桃 `#B4532A`。
+- 現用 `THEME = 'kidshk-storybook'`（親子繪本館・柔霧紫）：奶霜白底 `#FFFBF7` + 柔霧紫 `#6B3FA0`（白字 7.38:1）＋陶土珊瑚 `#D97757`（只作裝飾）＋深紫灰墨色 `#2E233A`；全站唯一實色白字按鈕用柔霧紫。
+- 首頁 Hero 用奶霜紙感淺底＋細線分隔 Editorial 排版（非實心深色），手機先壓縮高度，確保 390px 第一篇文章在摺疊線以上。
 - 改 `site.config.mjs` 嘅 `THEMES` 或者 `THEME` 就換晒全站顏色；`src/lib/theme.mjs` 會自動調深到 WCAG AA（4.5:1）。用 `node -e "import('./src/lib/theme.mjs').then(m=>console.table(m.themeReport()))"` 核對全部 token ≥4.5。
 - 預覽可以 `KIDSHK_THEME=<key> npm run build`。
 - 字體：系統字（PingFang HK／Noto Sans HK…）；標題用裝置本地宋體／Noto Serif，零下載。

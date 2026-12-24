@@ -4,7 +4,7 @@ import { themeName } from '../lib/theme.mjs';
 export const GET = () =>
   new Response(JSON.stringify({
     name: `${SITE.name} ${SITE.tagline}`, short_name: SITE.name, start_url: '/', display: 'browser',
-    background_color: '#FFFFFF', theme_color: THEMES[themeName()].primary,
+    background_color: THEMES[themeName()].bg, theme_color: THEMES[themeName()].primary,
     icons: [
       { src: BRAND.icon192, sizes: '192x192', type: 'image/png', purpose: 'any' },
       { src: BRAND.icon, sizes: '512x512', type: 'image/png', purpose: 'any' },
