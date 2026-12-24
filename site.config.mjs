@@ -126,7 +126,7 @@ export const CATEGORIES = {
 // =============================================================
 // Google Analytics 4 + Consent Mode v2：ga4Id 留空 = 唔載入任何 GA4；填好後只喺 productionHost 上報。
 export const ANALYTICS = {
-  ga4Id: '', // 留空：GSC / GA4 屬性建好後再填入，例如 'G-XXXXXXXXXX'
+  ga4Id: 'G-TK24QFF4YH', // GA4 衡量 ID（property 571509304 / stream KidsHK）
   productionHost: 'kidshk.github.io',
   // 呢啲地區預設 denied（EEA + 英國 + 瑞士），其他地區預設 granted
   deniedRegions: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
@@ -179,9 +179,9 @@ export const THEME = 'kidshk-sky-apricot';
 //  ⚠️ 唔好作一個用戶名／ID；未開帳戶就保持留空。
 // =============================================================
 export const NEWSLETTER = {
-  provider: '', // '' | 'buttondown' | 'mailerlite' | 'formspree'
+  provider: 'mailerlite', // '' | 'buttondown' | 'mailerlite' | 'formspree'
   buttondown: { username: '' },
-  mailerlite: { action: '' },
+  mailerlite: { action: 'https://assets.mailerlite.com/jsonp/2884528/forms/207721155140781306/subscribe' },
   formspree: { formId: '' },
   heading: '每星期一個，香港家長實用提醒',
   blurb: '升學報名、津貼申請、疫苗時間表同親子好去處有新更新，第一時間話你知。免費訂閱，隨時一撳取消。',
