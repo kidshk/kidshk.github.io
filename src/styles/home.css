@@ -1,0 +1,72 @@
+/* =============================================================
+   KidsHK 首頁 v2（2026-12-26）— 親子育兒雜誌骨架
+   居中柔和 Hero（1 句暖心標題 + 1 顆按鈕）→ 2 列緊湊圖文小卡（大圓角 + 暖色標籤）
+   只喺首頁用，class 全部 kh- 前綴，唔影響文章／分類／其他頁。
+   ============================================================= */
+.kh-hero { position: relative; background: linear-gradient(180deg, var(--c-alt) 0%, var(--c-bg) 100%); border-bottom: 1px solid var(--c-line); overflow: hidden; }
+.kh-hero::before { content: ""; position: absolute; width: 240px; height: 240px; border-radius: 50%; background: var(--c-accent-soft); opacity: .6; top: -130px; right: -80px; pointer-events: none; }
+.kh-hero::after { content: ""; position: absolute; width: 180px; height: 180px; border-radius: 50%; background: var(--c-primary-soft); bottom: -110px; left: -70px; pointer-events: none; }
+.kh-hero-in { position: relative; z-index: 1; text-align: center; padding-top: 34px; padding-bottom: 30px; }
+.kh-kicker { margin: 0 0 12px; font-size: 12px; font-weight: 700; letter-spacing: .2em; color: var(--c-accent-ink); }
+.kh-kicker::before, .kh-kicker::after { content: ""; display: inline-block; width: 18px; height: 1px; background: var(--c-accent); vertical-align: middle; margin: 0 10px; }
+.kh-h1 { margin: 0 auto 12px; font-family: var(--font-display); font-weight: 800; font-size: 27px; line-height: 1.38; color: var(--c-primary); max-width: 15em; letter-spacing: .01em; }
+.kh-deck { margin: 0 auto 20px; max-width: 30em; font-size: 14px; line-height: 1.75; color: var(--c-muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.kh-cta { display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 26px; border-radius: 999px; background: var(--c-cta); color: #fff; font-weight: 700; font-size: 15px; text-decoration: none; box-shadow: 0 8px 20px rgba(107, 63, 160, .22); transition: background-color .15s, transform .15s; }
+.kh-cta:hover { background: var(--c-cta-hover); color: #fff; }
+.kh-cta:active { background: var(--c-cta-active); }
+.kh-cta:focus-visible { outline: 3px solid var(--c-primary); outline-offset: 3px; }
+
+.kh-sec { padding: 28px 0 30px; }
+.kh-sec--alt { background: var(--c-alt); border-top: 1px solid var(--c-line); border-bottom: 1px solid var(--c-line); }
+.kh-sec--nl { border-top: 0; padding-top: 8px; }
+.kh-about { padding: 18px 0 26px; border-top: 1px solid var(--c-line); }
+.kh-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.kh-head h2 { margin: 0; font-family: var(--font-display); font-size: 21px; font-weight: 800; color: var(--c-primary); line-height: 1.35; }
+.kh-head h2::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--c-accent); margin-right: 8px; vertical-align: 3px; }
+.kh-head a { font-size: 13px; font-weight: 700; color: var(--c-primary); text-decoration: none; white-space: nowrap; }
+.kh-head a:hover { text-decoration: underline; text-decoration-color: var(--c-accent); text-underline-offset: 3px; }
+
+.kh-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 14px; }
+.kh-card { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.kh-card-img { display: block; border-radius: 16px; overflow: hidden; aspect-ratio: 4 / 3; background: var(--c-primary-soft); box-shadow: 0 4px 14px rgba(46, 35, 58, .08); }
+.kh-card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease; }
+.kh-card:hover .kh-card-img img { transform: scale(1.03); }
+.kh-card-body { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.kh-tag { align-self: flex-start; font-size: 11px; font-weight: 700; line-height: 1.5; padding: 2px 10px; border-radius: 999px; background: var(--c-tag-bg); color: var(--c-tag-fg); text-decoration: none; white-space: nowrap; }
+.kh-tag:hover { background: var(--c-accent-soft); color: var(--c-accent-ink); }
+.kh-card-title { margin: 0; font-size: 14.5px; line-height: 1.5; font-weight: 700; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.kh-card-title a { color: var(--c-text); text-decoration: none; }
+.kh-card-title a:hover { color: var(--c-primary); text-decoration: underline; text-decoration-color: var(--c-accent); text-decoration-thickness: 2px; }
+.kh-meta { margin: 0; font-size: 11.5px; color: var(--c-muted); font-variant-numeric: tabular-nums; }
+
+.kh-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.kh-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 42px; padding: 0 14px; border-radius: 999px; background: var(--c-surface); border: 1px solid var(--c-line); color: var(--c-primary); font-size: 13.5px; font-weight: 700; text-decoration: none; }
+.kh-chip .cat-icon { color: var(--c-accent-ink); }
+.kh-chip small { font-weight: 600; color: var(--c-muted); font-size: 11.5px; font-variant-numeric: tabular-nums; }
+.kh-chip:hover { border-color: var(--c-primary); background: var(--c-primary-soft); }
+.kh-note { margin: 0; font-size: 12px; line-height: 1.7; color: var(--c-muted); }
+
+@media (min-width: 640px) {
+  .kh-hero-in { padding-top: 50px; padding-bottom: 46px; }
+  .kh-h1 { font-size: 38px; }
+  .kh-deck { font-size: 16px; -webkit-line-clamp: 2; margin-bottom: 24px; }
+  .kh-cta { min-height: 50px; padding: 0 32px; font-size: 16px; }
+  .kh-sec { padding: 40px 0; }
+  .kh-head h2 { font-size: 25px; }
+  .kh-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px 20px; }
+  .kh-card-img { aspect-ratio: 16 / 10; border-radius: 20px; }
+  .kh-card-title { font-size: 16px; }
+  .kh-meta { font-size: 12.5px; }
+  .kh-tag { font-size: 12px; padding: 3px 11px; }
+}
+@media (min-width: 1080px) {
+  .kh-hero-in { padding-top: 58px; padding-bottom: 54px; }
+  .kh-h1 { font-size: 44px; }
+  .kh-sec { padding: 48px 0; }
+  .kh-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px 24px; }
+  .kh-head h2 { font-size: 27px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .kh-card-img img, .kh-cta { transition: none; }
+  .kh-card:hover .kh-card-img img { transform: none; }
+}
